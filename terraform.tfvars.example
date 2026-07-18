@@ -1,0 +1,13 @@
+# Copy to terraform.tfvars and adjust. Never commit real tfvars with secrets.
+region          = "ap-south-1"
+environment     = "dev"
+cluster_name    = "demo-eks"
+cluster_version = "1.29"
+
+node_instance_types = ["t3.medium"]
+node_desired_size   = 2
+node_min_size       = 1
+node_max_size       = 4
+
+# Set true in non-prod to run workers on Spot and cut compute cost ~60-70%.
+use_spot = true
